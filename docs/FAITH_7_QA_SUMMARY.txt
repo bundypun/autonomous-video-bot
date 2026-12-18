@@ -1,0 +1,213 @@
+每日靈修小品 · 七部 45 秒短片 — QA 驗收總表
+日期：2026-12-17（HKT）
+輸出資料夾：/home/yuekun/Desktop/每日靈修_7部_45s
+共同規格：44.834 s（2.0 s 片頭 + 8×121 幀 @24 fps + 2.5 s 片尾）；H.264 yuv420p 1280×704；AAC 48 kHz 立體聲；loudnorm −16 LUFS / −1.5 dBTP。
+字幕：J-cut 語音可跨到下一鏡，字幕一律夾在本鏡邊界內；所有影片已重新組片並重跑 QA。
+
+01_嫉妒心_45s.mp4 | 雅各書 3:16 | 39.5 MiB  bitrate: 7398 kb/s | -16.1 LUFS | sha256(前12碼):f4153059fa0c
+02_愛的考驗_45s.mp4 | 哥林多前書 13:4,8 | 43.9 MiB  bitrate: 8206 kb/s | -16.3 LUFS | sha256(前12碼):42be2a532f5d
+03_聽道行道_45s.mp4 | 雅各書 1:22 | 50.1 MiB  bitrate: 9370 kb/s | -16.4 LUFS | sha256(前12碼):615609a1e550
+04_分享之樂_45s.mp4 | 彼得前書 3:8 | 45.9 MiB  bitrate: 8589 kb/s | -16.8 LUFS | sha256(前12碼):3fb8f8720450
+05_重要的事_45s.mp4 | 馬太福音 6:25 | 44.5 MiB  bitrate: 8323 kb/s | -16.3 LUFS | sha256(前12碼):2738af95f34a
+06_沒有義人_45s.mp4 | 約翰福音 3:19 | 35.9 MiB  bitrate: 6713 kb/s | -16.1 LUFS | sha256(前12碼):8c5018d3e567
+07_愚蠢與蒼老_45s.mp4 | 傳道書 12:1 | 37.4 MiB  bitrate: 7004 kb/s | -16.1 LUFS | sha256(前12碼):55d928d65372
+
+每部完整 QA 報告見下方附錄（qa_reports/）。
+
+===== 01_嫉妒心_45s.mp4 =====
+== faith_01_envy ==
+file: /home/yuekun/autonomous-video-bot/output/faith_01_envy/FILM_pilot_zh.mp4
+size: 39.5 MiB  bitrate: 7398 kb/s
+duration: 44.834 s (expected 44.833 s)
+video: h264 1280x704 24/1 fps frames=1076
+audio: aac 48000 Hz 2 ch
+Input Integrated:    -16.1 LUFS
+Input True Peak:      -1.5 dBTP
+Input LRA:             4.2 LU
+speech:
+  s01.1 narrator  2.25 ->  7.51 (shot ends  7.04)  <-- crosses into next shot
+  s02.1 narrator  7.69 -> 13.52 (shot ends 12.08)  <-- crosses into next shot
+  s03.1 rival    13.70 -> 16.11 (shot ends 17.12)
+  s04.1 narrator 17.38 -> 22.46 (shot ends 22.17)  <-- crosses into next shot
+  s05.1 narrator 22.64 -> 25.96 (shot ends 27.21)
+  s06.1 elder    27.46 -> 32.46 (shot ends 32.25)  <-- crosses into next shot
+  s07.1 narrator 32.64 -> 37.37 (shot ends 37.29)  <-- crosses into next shot
+  s08.1 narrator 37.55 -> 42.39 (shot ends 42.33)  <-- crosses into next shot
+last speech end: 42.39 s; end card starts: 42.33 s
+lines: 8; cards: 嫉妒心 / 在何處有嫉妒，就在何處有擾亂
+checks:
+  duration ok: True
+  resolution ok: 1280x704 == 1280x704
+  fps ok: 24/1 == 24/1
+  speech ends before end card: True
+privacy: synthetic cast, synthetic voice, no cloud inference, no watermark
+
+===== 02_愛的考驗_45s.mp4 =====
+== faith_02_love ==
+file: /home/yuekun/autonomous-video-bot/output/faith_02_love/FILM_pilot_zh.mp4
+size: 43.9 MiB  bitrate: 8206 kb/s
+duration: 44.834 s (expected 44.833 s)
+video: h264 1280x704 24/1 fps frames=1076
+audio: aac 48000 Hz 2 ch
+Input Integrated:    -16.3 LUFS
+Input True Peak:      -1.5 dBTP
+Input LRA:             6.5 LU
+speech:
+  s01.1 narrator  2.25 ->  6.53 (shot ends  7.04)
+  s02.1 narrator  7.24 -> 13.59 (shot ends 12.08)  <-- crosses into next shot
+  s03.1 narrator 13.77 -> 18.19 (shot ends 17.12)  <-- crosses into next shot
+  s04.1 narrator 18.37 -> 22.69 (shot ends 22.17)  <-- crosses into next shot
+  s05.1 love     22.87 -> 24.53 (shot ends 27.21)
+  s05.2 time     24.71 -> 26.75 (shot ends 27.21)
+  s06.1 narrator 27.41 -> 30.83 (shot ends 32.25)
+  s07.1 narrator 32.45 -> 36.87 (shot ends 37.29)
+  s08.1 narrator 37.49 -> 40.91 (shot ends 42.33)
+last speech end: 40.91 s; end card starts: 42.33 s
+lines: 9; cards: 愛的考驗 / 愛是永不止息
+checks:
+  duration ok: True
+  resolution ok: 1280x704 == 1280x704
+  fps ok: 24/1 == 24/1
+  speech ends before end card: True
+privacy: synthetic cast, synthetic voice, no cloud inference, no watermark
+
+===== 03_聽道行道_45s.mp4 =====
+== faith_03_obey ==
+file: /home/yuekun/autonomous-video-bot/output/faith_03_obey/FILM_pilot_zh.mp4
+size: 50.1 MiB  bitrate: 9370 kb/s
+duration: 44.834 s (expected 44.833 s)
+video: h264 1280x704 24/1 fps frames=1076
+audio: aac 48000 Hz 2 ch
+Input Integrated:    -16.4 LUFS
+Input True Peak:      -1.5 dBTP
+Input LRA:             7.3 LU
+speech:
+  s01.1 narrator  2.25 ->  5.93 (shot ends  7.04)
+  s02.1 narrator  7.29 -> 11.96 (shot ends 12.08)
+  s03.1 talker   12.48 -> 15.67 (shot ends 17.12)
+  s04.1 narrator 17.38 -> 21.50 (shot ends 22.17)
+  s05.1 talker   22.57 -> 26.14 (shot ends 27.21)
+  s06.1 narrator 27.46 -> 32.70 (shot ends 32.25)  <-- crosses into next shot
+  s07.1 elder    32.88 -> 37.17 (shot ends 37.29)
+  s08.1 narrator 37.54 -> 40.09 (shot ends 42.33)
+last speech end: 40.09 s; end card starts: 42.33 s
+lines: 8; cards: 聽道行道 / 不要單單聽道，要行道
+checks:
+  duration ok: True
+  resolution ok: 1280x704 == 1280x704
+  fps ok: 24/1 == 24/1
+  speech ends before end card: True
+privacy: synthetic cast, synthetic voice, no cloud inference, no watermark
+
+===== 04_分享之樂_45s.mp4 =====
+== faith_04_share ==
+file: /home/yuekun/autonomous-video-bot/output/faith_04_share/FILM_pilot_zh.mp4
+size: 45.9 MiB  bitrate: 8589 kb/s
+duration: 44.834 s (expected 44.833 s)
+video: h264 1280x704 24/1 fps frames=1076
+audio: aac 48000 Hz 2 ch
+Input Integrated:    -16.8 LUFS
+Input True Peak:      -1.5 dBTP
+Input LRA:             7.6 LU
+speech:
+  s01.1 narrator  2.30 ->  5.74 (shot ends  7.04)
+  s02.1 narrator  7.34 -> 10.31 (shot ends 12.08)
+  s03.1 bing     12.43 -> 15.78 (shot ends 17.12)
+  s04.1 narrator 17.32 -> 21.68 (shot ends 22.17)
+  s05.1 narrator 22.42 -> 27.34 (shot ends 27.21)  <-- crosses into next shot
+  s06.1 youth    27.61 -> 29.49 (shot ends 32.25)
+  s07.1 youth    32.55 -> 35.91 (shot ends 37.29)
+  s08.1 narrator 37.59 -> 40.24 (shot ends 42.33)
+last speech end: 40.24 s; end card starts: 42.33 s
+lines: 8; cards: 分享之樂 / 彼此體恤，相愛如弟兄
+checks:
+  duration ok: True
+  resolution ok: 1280x704 == 1280x704
+  fps ok: 24/1 == 24/1
+  speech ends before end card: True
+privacy: synthetic cast, synthetic voice, no cloud inference, no watermark
+
+===== 05_重要的事_45s.mp4 =====
+== faith_05_important ==
+file: /home/yuekun/autonomous-video-bot/output/faith_05_important/FILM_pilot_zh.mp4
+size: 44.5 MiB  bitrate: 8323 kb/s
+duration: 44.834 s (expected 44.833 s)
+video: h264 1280x704 24/1 fps frames=1076
+audio: aac 48000 Hz 2 ch
+Input Integrated:    -16.3 LUFS
+Input True Peak:      -1.5 dBTP
+Input LRA:             6.2 LU
+speech:
+  s01.1 narrator  2.30 ->  7.42 (shot ends  7.04)  <-- crosses into next shot
+  s02.1 narrator  7.60 -> 10.41 (shot ends 12.08)
+  s03.1 proud    12.43 -> 17.17 (shot ends 17.12)
+  s04.1 narrator 17.43 -> 21.52 (shot ends 22.17)
+  s05.1 proud    22.52 -> 27.51 (shot ends 27.21)  <-- crosses into next shot
+  s06.1 narrator 27.69 -> 31.75 (shot ends 32.25)
+  s07.1 humble   32.65 -> 35.89 (shot ends 37.29)
+  s08.1 narrator 37.59 -> 41.30 (shot ends 42.33)
+last speech end: 41.30 s; end card starts: 42.33 s
+lines: 8; cards: 重要的事 / 生命不勝於飲食嗎？
+checks:
+  duration ok: True
+  resolution ok: 1280x704 == 1280x704
+  fps ok: 24/1 == 24/1
+  speech ends before end card: True
+privacy: synthetic cast, synthetic voice, no cloud inference, no watermark
+
+===== 06_沒有義人_45s.mp4 =====
+== faith_06_righteous ==
+file: /home/yuekun/autonomous-video-bot/output/faith_06_righteous/FILM_pilot_zh.mp4
+size: 35.9 MiB  bitrate: 6713 kb/s
+duration: 44.834 s (expected 44.833 s)
+video: h264 1280x704 24/1 fps frames=1076
+audio: aac 48000 Hz 2 ch
+Input Integrated:    -16.1 LUFS
+Input True Peak:      -1.5 dBTP
+Input LRA:             6.0 LU
+speech:
+  s01.1 seeker    2.35 ->  6.20 (shot ends  7.04)
+  s02.1 narrator  7.34 -> 11.71 (shot ends 12.08)
+  s03.1 narrator 12.43 -> 15.06 (shot ends 17.12)
+  s04.1 narrator 17.38 -> 21.87 (shot ends 22.17)
+  s05.1 seeker   22.57 -> 25.13 (shot ends 27.21)
+  s06.1 pastor   27.51 -> 33.18 (shot ends 32.25)  <-- crosses into next shot
+  s07.1 narrator 33.36 -> 38.39 (shot ends 37.29)  <-- crosses into next shot
+  s08.1 narrator 38.57 -> 42.35 (shot ends 42.33)
+last speech end: 42.35 s; end card starts: 42.33 s
+lines: 8; cards: 沒有義人 / 世人因自己的行為是惡的
+checks:
+  duration ok: True
+  resolution ok: 1280x704 == 1280x704
+  fps ok: 24/1 == 24/1
+  speech ends before end card: True
+privacy: synthetic cast, synthetic voice, no cloud inference, no watermark
+
+===== 07_愚蠢與蒼老_45s.mp4 =====
+== faith_07_age ==
+file: /home/yuekun/autonomous-video-bot/output/faith_07_age/FILM_pilot_zh.mp4
+size: 37.4 MiB  bitrate: 7004 kb/s
+duration: 44.834 s (expected 44.833 s)
+video: h264 1280x704 24/1 fps frames=1076
+audio: aac 48000 Hz 2 ch
+Input Integrated:    -16.1 LUFS
+Input True Peak:      -1.5 dBTP
+Input LRA:             4.8 LU
+speech:
+  s01.1 narrator  2.30 ->  6.97 (shot ends  7.04)
+  s02.1 narrator  7.29 -> 12.11 (shot ends 12.08)
+  s03.1 passerby 12.43 -> 15.73 (shot ends 17.12)
+  s04.1 oldman   17.48 -> 21.16 (shot ends 22.17)
+  s05.1 oldman   22.47 -> 26.97 (shot ends 27.21)
+  s06.1 narrator 27.51 -> 31.73 (shot ends 32.25)
+  s07.1 passerby 32.50 -> 35.44 (shot ends 37.29)
+  s07.2 oldman   35.62 -> 37.98 (shot ends 37.29)  <-- crosses into next shot
+  s08.1 narrator 38.16 -> 41.42 (shot ends 42.33)
+last speech end: 41.42 s; end card starts: 42.33 s
+lines: 9; cards: 愚蠢與蒼老 / 當記念造你的主
+checks:
+  duration ok: True
+  resolution ok: 1280x704 == 1280x704
+  fps ok: 24/1 == 24/1
+  speech ends before end card: True
+privacy: synthetic cast, synthetic voice, no cloud inference, no watermark

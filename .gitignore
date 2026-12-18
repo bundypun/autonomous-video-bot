@@ -1,0 +1,21 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+output/
+logs/
+backends/
+*.session
+*.session-journal
+# model weights, media and local model caches are not committed
+*.safetensors
+*.ckpt
+*.pth
+*.gguf
+*.onnx
+*.bin
+*.mp4
+*.mov
+*.wav
+*.mp3
+.DS_Store
